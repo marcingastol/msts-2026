@@ -11,7 +11,7 @@ Write-Host "Request URL : $($Request.Url)"
 # Cosmos DB connection settings from application settings
 Write-Host "--- Reading app settings ---"
 $cosmosEndpoint = "https://cosmos-26.documents.azure.com"   # e.g. https://<account>.documents.azure.com
-$cosmosKey      = "PNWG19t4Iz8wqASjiVw5Xkvl5rbNpR1nC632VqUyZV5xGyR6cWfPbsUNEPw0NTDX8Qr4oKPPDzdOACDbQ4R4rQ=="        # primary or secondary master key (Base64)
+$cosmosKey      = ""        # primary or secondary master key (Base64)
 $database       = "msts-db"              # database name
 $container      = "msts-container"             # container / collection name
 $pkProperty     = "msts" # property name used as partition key, e.g. 'id'
